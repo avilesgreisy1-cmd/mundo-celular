@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mundo Celular</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0b0b0b;
+  color: white;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(90deg, black, #111);
+}
+
+header img {
+  width: 120px;
+}
+
+h1 {
+  margin: 10px 0;
+  font-weight: 700;
+  color: #00c3ff;
+}
+
+.banner {
+  background: linear-gradient(90deg, #00c3ff, #0066ff);
+  padding: 15px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* GRID */
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  background: #111;
+  border-radius: 15px;
+  padding: 15px;
+  transition: 0.3s;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.5);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,195,255,0.3);
+}
+
+.card h2 {
+  font-size: 18px;
+  color: #00c3ff;
+}
+
+.price {
+  font-size: 22px;
+  color: #00ff88;
+  font-weight: bold;
+}
+
+.btn {
+  display: block;
+  margin-top: 10px;
+  padding: 12px;
+  background: linear-gradient(90deg, #00c3ff, #0066ff);
+  color: white;
+  text-align: center;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* WHATSAPP FLOAT */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="LOGO_AQUI.png">
+  <h1>Mundo Celular 📱</h1>
+</header>
+
+<div class="banner">
+🔥 Ofertas exclusivas • Equipos nuevos • Entrega rápida 🔥
+</div>
+
+<div class="container">
+
+<div class="card">
+<h2>Redmi A5</h2>
+<p>6GB / 64GB</p>
+<p class="price">$110</p>
+<p>📱 120Hz • 📸 32MP • 🔋 5200 mAh</p>
+<a class="btn" href="https://wa.me/5353175942?text=Hola%20quiero%20el%20Redmi%20A5">Comprar</a>
+</div>
+
+<div class="card">
+<h2>Redmi 14C</h2>
+<p>4GB / 128GB</p>
+<p class="price">$120</p>
+<p>📸 50MP • 🔋 5160 mAh • ⚡ 120Hz</p>
+<a class="btn" href="https://wa.me/5353175942?text=Hola%20quiero%20el%20Redmi%2014C">Comprar</a>
+</div>
+
+<div class="card">
+<h2>Redmi Note 15</h2>
+<p>8GB / 512GB</p>
+<p class="price">$220</p>
+<p>🔥 AMOLED • 📸 108MP • ⚡ Rápido</p>
+<a class="btn" href="https://wa.me/5353175942?text=Hola%20quiero%20el%20Note%2015">Comprar</a>
+</div>
+
+<div class="card">
+<h2>Samsung A26 5G</h2>
+<p>6GB / 128GB</p>
+<p class="price">$197</p>
+<p>🚀 5G • 📸 50MP • 💧 IP67</p>
+<a class="btn" href="https://wa.me/5353175942?text=Hola%20quiero%20el%20A26">Comprar</a>
+</div>
+
+<div class="card">
+<h2>Honor X8b</h2>
+<p>8GB / 512GB</p>
+<p class="price">$200</p>
+<p>📸 108MP • 💎 AMOLED</p>
+<a class="btn" href="https://wa.me/5353175942?text=Hola%20quiero%20el%20X8b">Comprar</a>
+</div>
+
+<div class="card">
+<h2>Tecno Spark 30 Pro</h2>
+<p>16GB / 256GB</p>
+<p class="price">$160</p>
+<p>🔥 108MP • ⚡ 120Hz</p>
+<a class="btn" href="https://wa.me/5353175942?text=Hola%20quiero%20el%20Spark%2030%20Pro">Comprar</a>
+</div>
+
+</div>
+
+<a class="whatsapp" href="https://wa.me/5353175942?text=Hola%20quiero%20información">💬</a>
+
+</body>
+</html>
